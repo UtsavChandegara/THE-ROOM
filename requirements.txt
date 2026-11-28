@@ -1,0 +1,8 @@
+opencv-python
+numpy
+mediapipe==0.10.21
+torch
+torchvision
+transformers
+PyOpenGL
+PyOpenGL_accelerate
